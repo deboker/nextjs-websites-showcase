@@ -95,6 +95,16 @@ A modern pet services website concept with a friendly and approachable visual id
 
 ---
 
+### 8. Calden Massage Studio
+
+A refined massage and wellness studio website concept focused on relaxation, personalised treatments and a calm, contemporary user experience.
+
+**[Visit Live Demo](https://calden-massage-studio.netlify.app/)**
+
+<img width="1920" alt="Calden massage studio - Homepage" src="https://github.com/user-attachments/assets/47ca6feb-986f-4d3a-9c2e-0ca29b6aca50" />
+
+---
+
 ## Development Focus
 
 - Modern frontend development with Next.js and React
